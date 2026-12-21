@@ -18,23 +18,23 @@
 
 <script id="hexo-configurations">
     var NexT = window.NexT || {};
-    var CONFIG = {"hostname":"blog.doctoroyy.net","root":"/","scheme":"Gemini","version":"7.8.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":true,"show_result":true,"style":"mac"},"back2top":{"enable":true,"sidebar":false,"scrollpercent":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":true,"mediumzoom":false,"lazyload":true,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":false,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}}};
+    var CONFIG = {"hostname":"doctoroyy.net","root":"/","scheme":"Gemini","version":"7.8.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":true,"show_result":true,"style":"mac"},"back2top":{"enable":true,"sidebar":false,"scrollpercent":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":true,"mediumzoom":false,"lazyload":true,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":false,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}}};
   </script>
 
   <meta name="description" content="1.apply(thisArg, [argsArray])在实现之前，首先看一下MDN上关于apply函数的说明：  apply() 方法调用一个具有给定this值的函数，以及作为一个数组（或类似数组对象）提供的参数。  apply函数会将当前调用函数的this绑定在thisArgs上，我们知道，在JavaScript中，常见的函数绑定this的方法除了apply,call之外，还会在函数被当做对">
 <meta property="og:type" content="article">
 <meta property="og:title" content="模拟实现JavaScript中的apply, call函数">
-<meta property="og:url" content="https://blog.doctoroyy.net/2019/12/24/%E6%A8%A1%E6%8B%9F%E5%AE%9E%E7%8E%B0JavaScript%E4%B8%AD%E7%9A%84apply-call%E5%87%BD%E6%95%B0/index.html">
+<meta property="og:url" content="https://doctoroyy.net/2019/12/24/%E6%A8%A1%E6%8B%9F%E5%AE%9E%E7%8E%B0JavaScript%E4%B8%AD%E7%9A%84apply-call%E5%87%BD%E6%95%B0/index.html">
 <meta property="og:site_name" content="xiaoyu&#39;s blog">
 <meta property="og:description" content="1.apply(thisArg, [argsArray])在实现之前，首先看一下MDN上关于apply函数的说明：  apply() 方法调用一个具有给定this值的函数，以及作为一个数组（或类似数组对象）提供的参数。  apply函数会将当前调用函数的this绑定在thisArgs上，我们知道，在JavaScript中，常见的函数绑定this的方法除了apply,call之外，还会在函数被当做对">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2019-12-24T15:53:19.000Z">
-<meta property="article:modified_time" content="2025-08-11T13:49:06.441Z">
+<meta property="article:modified_time" content="2026-12-21T02:53:29.225Z">
 <meta property="article:author" content="xiaoyu">
 <meta property="article:tag" content="JavaScript">
 <meta name="twitter:card" content="summary">
 
-<link rel="canonical" href="https://blog.doctoroyy.net/2019/12/24/%E6%A8%A1%E6%8B%9F%E5%AE%9E%E7%8E%B0JavaScript%E4%B8%AD%E7%9A%84apply-call%E5%87%BD%E6%95%B0/">
+<link rel="canonical" href="https://doctoroyy.net/2019/12/24/%E6%A8%A1%E6%8B%9F%E5%AE%9E%E7%8E%B0JavaScript%E4%B8%AD%E7%9A%84apply-call%E5%87%BD%E6%95%B0/">
 
 
 <script id="page-configurations">
@@ -168,7 +168,7 @@
   
   
   <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="zh-CN">
-    <link itemprop="mainEntityOfPage" href="https://blog.doctoroyy.net/2019/12/24/%E6%A8%A1%E6%8B%9F%E5%AE%9E%E7%8E%B0JavaScript%E4%B8%AD%E7%9A%84apply-call%E5%87%BD%E6%95%B0/">
+    <link itemprop="mainEntityOfPage" href="https://doctoroyy.net/2019/12/24/%E6%A8%A1%E6%8B%9F%E5%AE%9E%E7%8E%B0JavaScript%E4%B8%AD%E7%9A%84apply-call%E5%87%BD%E6%95%B0/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
       <meta itemprop="image" content="https://s1.vika.cn/space/2021/01/22/cb972124b3ca4f2daebd9a963d8bbc8a?attname=crop_20210121143805.jpg">
@@ -415,7 +415,7 @@
 <div class="copyright">
   
   &copy; 
-  <span itemprop="copyrightYear">2025</span>
+  <span itemprop="copyrightYear">2026</span>
   <span class="with-love">
     <i class="fa fa-heart"></i>
   </span>
@@ -495,7 +495,7 @@
 </script>
 <script>
   var disqus_config = function() {
-    this.page.url = "https://blog.doctoroyy.net/2019/12/24/%E6%A8%A1%E6%8B%9F%E5%AE%9E%E7%8E%B0JavaScript%E4%B8%AD%E7%9A%84apply-call%E5%87%BD%E6%95%B0/";
+    this.page.url = "https://doctoroyy.net/2019/12/24/%E6%A8%A1%E6%8B%9F%E5%AE%9E%E7%8E%B0JavaScript%E4%B8%AD%E7%9A%84apply-call%E5%87%BD%E6%95%B0/";
     this.page.identifier = "2019/12/24/模拟实现JavaScript中的apply-call函数/";
     this.page.title = "模拟实现JavaScript中的apply, call函数";
     };
